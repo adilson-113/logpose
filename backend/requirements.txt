@@ -13,4 +13,4 @@ python-multipart
 langchain
 langchain-google-genai
 stripe
-psycopg
+psycopg[binary]
